@@ -1,0 +1,70 @@
+40 documents, 60 questions
+
+Task 1.1 table_to_text: 100.0% of the table cells kept with their labels
+Task 1.2 chunk_document: 100.0% of the documents pass
+348 chunks to index
+Index built in 0.2s | {'llm_calls': 0, 'llm_input_tokens': 0, 'llm_output_tokens': 0, 'cost_usd': 0.0}
+Wrote /Volumes/SAMSUNG/code/FTEC5660-HW4/experiments/full/B0/results.csv
+Task 2.1 valid, non-empty retrieval on answerable questions: 100.0%
+Task 2.2 parse_query fields right: 100.0%
+Task 2.3 retrieval recall@5 on answerable questions: 23.9%
+Task 3   answerable questions with chunks: 100.0% | unanswerable questions with []: 0.0%
+Task 4   answer accuracy: 40.0%
+
+By category       accuracy   recall
+  comparison         0.0%     0.0%
+  fact              66.7%    66.7%
+  table             13.6%    13.6%
+  unanswerable      92.9%        -
+
+Estimated points (the grade uses the private set):
+  Task 1.1   8.00 / 8
+  Task 1.2   7.00 / 7
+  Task 2.1   5.00 / 5
+  Task 2.2  10.00 / 10
+  Task 2.3   0.00 / 15
+  Task 3     0.00 / 10
+  Task 4     8.00 / 20
+  Total     38.00 / 75
+
+Your usage: {'llm_calls': 0, 'llm_input_tokens': 0, 'llm_output_tokens': 0, 'cost_usd': 0.0}
+Generator usage: {'llm_calls': 60, 'llm_input_tokens': 87159, 'llm_output_tokens': 179, 'cost_usd': 0.0132}
+Time: 6.8s (index 0.2s, retrieval 0.0s)
+{
+  "variant": "B0",
+  "mode": "full",
+  "change": "naive baseline",
+  "table_share": 1.0,
+  "document_share": 1.0,
+  "parse_mean": 1.0,
+  "valid_nonempty": 1.0,
+  "recall_at_5": 0.2391304347826087,
+  "kept": 1.0,
+  "rejected": 0.0,
+  "accuracy": 0.4,
+  "runtime_seconds": 6.814,
+  "retriever_usage": {
+    "llm_calls": 0,
+    "llm_input_tokens": 0,
+    "llm_output_tokens": 0,
+    "cost_usd": 0.0
+  },
+  "generator_usage": {
+    "llm_calls": 60,
+    "llm_input_tokens": 87159,
+    "llm_output_tokens": 179,
+    "cost_usd": 0.0132
+  },
+  "code_sha256": "cc9e1960778fb3683c57b72aa9b422ec1774d780c6d73e273ea0e2124b6d06b8",
+  "configuration": {
+    "chunk_size": 1000,
+    "baseline_overlap": 100,
+    "top_k": 5,
+    "tables": false,
+    "structure": false,
+    "metadata_filter": false,
+    "per_company": false,
+    "abstention": false,
+    "lexical_rerank": false
+  }
+}

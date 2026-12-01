@@ -1,0 +1,38 @@
+{
+  "variant": "V6",
+  "mode": "full",
+  "change": "lexical coverage reranking",
+  "table_share": 1.0,
+  "document_share": 1.0,
+  "parse_mean": 1.0,
+  "valid_nonempty": 1.0,
+  "recall_at_5": 1.0,
+  "kept": 1.0,
+  "rejected": 1.0,
+  "accuracy": 0.9833333333333333,
+  "runtime_seconds": 6.339,
+  "retriever_usage": {
+    "llm_calls": 0,
+    "llm_input_tokens": 0,
+    "llm_output_tokens": 0,
+    "cost_usd": 0.0
+  },
+  "generator_usage": {
+    "llm_calls": 46,
+    "llm_input_tokens": 50497,
+    "llm_output_tokens": 159,
+    "cost_usd": 0.0077
+  },
+  "code_sha256": "cc9e1960778fb3683c57b72aa9b422ec1774d780c6d73e273ea0e2124b6d06b8",
+  "configuration": {
+    "chunk_size": 1000,
+    "baseline_overlap": 100,
+    "top_k": 5,
+    "tables": true,
+    "structure": true,
+    "metadata_filter": true,
+    "per_company": true,
+    "abstention": true,
+    "lexical_rerank": true
+  }
+}

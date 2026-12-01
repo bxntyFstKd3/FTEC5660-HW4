@@ -1,0 +1,268 @@
+[
+  {
+    "variant": "B0",
+    "mode": "full",
+    "change": "naive baseline",
+    "table_share": 1.0,
+    "document_share": 1.0,
+    "parse_mean": 1.0,
+    "valid_nonempty": 1.0,
+    "recall_at_5": 0.2391304347826087,
+    "kept": 1.0,
+    "rejected": 0.0,
+    "accuracy": 0.4,
+    "runtime_seconds": 6.814,
+    "retriever_usage": {
+      "llm_calls": 0,
+      "llm_input_tokens": 0,
+      "llm_output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "generator_usage": {
+      "llm_calls": 60,
+      "llm_input_tokens": 87159,
+      "llm_output_tokens": 179,
+      "cost_usd": 0.0132
+    },
+    "code_sha256": "cc9e1960778fb3683c57b72aa9b422ec1774d780c6d73e273ea0e2124b6d06b8",
+    "configuration": {
+      "chunk_size": 1000,
+      "baseline_overlap": 100,
+      "top_k": 5,
+      "tables": false,
+      "structure": false,
+      "metadata_filter": false,
+      "per_company": false,
+      "abstention": false,
+      "lexical_rerank": false
+    }
+  },
+  {
+    "variant": "V1",
+    "mode": "full",
+    "change": "table conversion",
+    "table_share": 1.0,
+    "document_share": 1.0,
+    "parse_mean": 1.0,
+    "valid_nonempty": 1.0,
+    "recall_at_5": 0.2608695652173913,
+    "kept": 1.0,
+    "rejected": 0.0,
+    "accuracy": 0.43333333333333335,
+    "runtime_seconds": 140.682,
+    "retriever_usage": {
+      "llm_calls": 0,
+      "llm_input_tokens": 0,
+      "llm_output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "generator_usage": {
+      "llm_calls": 60,
+      "llm_input_tokens": 86456,
+      "llm_output_tokens": 180,
+      "cost_usd": 0.0131
+    },
+    "code_sha256": "cc9e1960778fb3683c57b72aa9b422ec1774d780c6d73e273ea0e2124b6d06b8",
+    "configuration": {
+      "chunk_size": 1000,
+      "baseline_overlap": 100,
+      "top_k": 5,
+      "tables": true,
+      "structure": false,
+      "metadata_filter": false,
+      "per_company": false,
+      "abstention": false,
+      "lexical_rerank": false
+    }
+  },
+  {
+    "variant": "V2",
+    "mode": "full",
+    "change": "structural chunking",
+    "table_share": 1.0,
+    "document_share": 1.0,
+    "parse_mean": 1.0,
+    "valid_nonempty": 1.0,
+    "recall_at_5": 0.2391304347826087,
+    "kept": 1.0,
+    "rejected": 0.0,
+    "accuracy": 0.4,
+    "runtime_seconds": 7.079,
+    "retriever_usage": {
+      "llm_calls": 0,
+      "llm_input_tokens": 0,
+      "llm_output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "generator_usage": {
+      "llm_calls": 60,
+      "llm_input_tokens": 49500,
+      "llm_output_tokens": 180,
+      "cost_usd": 0.0075
+    },
+    "code_sha256": "cc9e1960778fb3683c57b72aa9b422ec1774d780c6d73e273ea0e2124b6d06b8",
+    "configuration": {
+      "chunk_size": 1000,
+      "baseline_overlap": 100,
+      "top_k": 5,
+      "tables": true,
+      "structure": true,
+      "metadata_filter": false,
+      "per_company": false,
+      "abstention": false,
+      "lexical_rerank": false
+    }
+  },
+  {
+    "variant": "V3",
+    "mode": "full",
+    "change": "query parsing + metadata filtering",
+    "table_share": 1.0,
+    "document_share": 1.0,
+    "parse_mean": 1.0,
+    "valid_nonempty": 1.0,
+    "recall_at_5": 0.782608695652174,
+    "kept": 1.0,
+    "rejected": 0.7142857142857143,
+    "accuracy": 0.8333333333333334,
+    "runtime_seconds": 5.859,
+    "retriever_usage": {
+      "llm_calls": 0,
+      "llm_input_tokens": 0,
+      "llm_output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "generator_usage": {
+      "llm_calls": 50,
+      "llm_input_tokens": 46283,
+      "llm_output_tokens": 169,
+      "cost_usd": 0.007
+    },
+    "code_sha256": "cc9e1960778fb3683c57b72aa9b422ec1774d780c6d73e273ea0e2124b6d06b8",
+    "configuration": {
+      "chunk_size": 1000,
+      "baseline_overlap": 100,
+      "top_k": 5,
+      "tables": true,
+      "structure": true,
+      "metadata_filter": true,
+      "per_company": false,
+      "abstention": false,
+      "lexical_rerank": false
+    }
+  },
+  {
+    "variant": "V4",
+    "mode": "full",
+    "change": "per-company retrieval",
+    "table_share": 1.0,
+    "document_share": 1.0,
+    "parse_mean": 1.0,
+    "valid_nonempty": 1.0,
+    "recall_at_5": 0.782608695652174,
+    "kept": 1.0,
+    "rejected": 0.7142857142857143,
+    "accuracy": 0.8333333333333334,
+    "runtime_seconds": 6.204,
+    "retriever_usage": {
+      "llm_calls": 0,
+      "llm_input_tokens": 0,
+      "llm_output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "generator_usage": {
+      "llm_calls": 50,
+      "llm_input_tokens": 46283,
+      "llm_output_tokens": 170,
+      "cost_usd": 0.007
+    },
+    "code_sha256": "cc9e1960778fb3683c57b72aa9b422ec1774d780c6d73e273ea0e2124b6d06b8",
+    "configuration": {
+      "chunk_size": 1000,
+      "baseline_overlap": 100,
+      "top_k": 5,
+      "tables": true,
+      "structure": true,
+      "metadata_filter": true,
+      "per_company": true,
+      "abstention": false,
+      "lexical_rerank": false
+    }
+  },
+  {
+    "variant": "V5",
+    "mode": "full",
+    "change": "evidence-based abstention",
+    "table_share": 1.0,
+    "document_share": 1.0,
+    "parse_mean": 1.0,
+    "valid_nonempty": 0.8695652173913043,
+    "recall_at_5": 0.782608695652174,
+    "kept": 0.8695652173913043,
+    "rejected": 1.0,
+    "accuracy": 0.8333333333333334,
+    "runtime_seconds": 5.653,
+    "retriever_usage": {
+      "llm_calls": 0,
+      "llm_input_tokens": 0,
+      "llm_output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "generator_usage": {
+      "llm_calls": 40,
+      "llm_input_tokens": 39362,
+      "llm_output_tokens": 140,
+      "cost_usd": 0.006
+    },
+    "code_sha256": "cc9e1960778fb3683c57b72aa9b422ec1774d780c6d73e273ea0e2124b6d06b8",
+    "configuration": {
+      "chunk_size": 1000,
+      "baseline_overlap": 100,
+      "top_k": 5,
+      "tables": true,
+      "structure": true,
+      "metadata_filter": true,
+      "per_company": true,
+      "abstention": true,
+      "lexical_rerank": false
+    }
+  },
+  {
+    "variant": "V6",
+    "mode": "full",
+    "change": "lexical coverage reranking",
+    "table_share": 1.0,
+    "document_share": 1.0,
+    "parse_mean": 1.0,
+    "valid_nonempty": 1.0,
+    "recall_at_5": 1.0,
+    "kept": 1.0,
+    "rejected": 1.0,
+    "accuracy": 0.9833333333333333,
+    "runtime_seconds": 6.339,
+    "retriever_usage": {
+      "llm_calls": 0,
+      "llm_input_tokens": 0,
+      "llm_output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "generator_usage": {
+      "llm_calls": 46,
+      "llm_input_tokens": 50497,
+      "llm_output_tokens": 159,
+      "cost_usd": 0.0077
+    },
+    "code_sha256": "cc9e1960778fb3683c57b72aa9b422ec1774d780c6d73e273ea0e2124b6d06b8",
+    "configuration": {
+      "chunk_size": 1000,
+      "baseline_overlap": 100,
+      "top_k": 5,
+      "tables": true,
+      "structure": true,
+      "metadata_filter": true,
+      "per_company": true,
+      "abstention": true,
+      "lexical_rerank": true
+    }
+  }
+]
